@@ -1,0 +1,17 @@
+{
+  "game_name": "AI Strike",
+  "version": "0.6",
+  "engine": "Godot 4.8 Mobile",
+  "archive_file": "CS2_Mobile.zip",
+  "archive_bytes": 3638621,
+  "archive_mb": 3.47,
+  "unpacked_bytes": 4797948,
+  "unpacked_mb": 4.58,
+  "file_count": 199,
+  "download_url": "https://raw.githubusercontent.com/lesikarseniu21-bot/Cs-2/main/CS2_Mobile.zip",
+  "notes": [
+    "AI Strike v0.6: обновлённый экран загрузки в лаунчере и перед матчем",
+    "Новые аватарки игры и лаунчера, фикс прицела и спавна",
+    "Гранёные тактические модели бойцов, Karambit, Бабочка + осмотр"
+  ]
+}
